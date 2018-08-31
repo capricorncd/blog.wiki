@@ -50,3 +50,9 @@ ie8
 htmlOffsetHeight: 962,  bodyOffsetHeight: 6292
 htmlScrollHeight: 6292, bodyScrollHeight: 6292
 ```
+
+ie7
+```
+htmlOffsetHeight: 958,  bodyOffsetHeight: 6192
+htmlScrollHeight: 6192, bodyScrollHeight: 6192
+```
